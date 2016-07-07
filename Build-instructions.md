@@ -5,7 +5,7 @@ To build rover_mqtt natively, simply do:
 To build for your favorite Yocto-based operating system:
 
 ```
-# Source the environment setup script
+$ source /opt/poky/2.1+snapshot/environment-setup-cortexa7hf-neon-vfpv4-poky-linux-gnueabi
 $ ./bootstrap 
 $ ./configure $CONFIGURE_FLAGS 
 $ make
