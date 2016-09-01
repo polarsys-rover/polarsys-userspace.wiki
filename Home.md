@@ -1,4 +1,6 @@
 Welcome to the polarsys-userspace wiki!
+# Simulate Sensors
+    ./rover_mqtt/src/rover_mqtt -help
 # Simulate Camera
     $ ./camera-publish-simulated.sh
     Usage: ./camera-publish-simulated.sh DIR PERIOD
